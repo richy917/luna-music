@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+downloads/
+music/
+*.mp3
+*.m4a
+*.webm
+*.log
